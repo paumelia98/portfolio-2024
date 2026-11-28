@@ -58,6 +58,7 @@ export const Projects = () => {
             subtitle: t('subtitle_historicalMap'),
             stack: "React · MapLibre GL",
             imageUrl: "/projects/historicalmap.jpg",
+            link: "https://historicalworldmap.com/",
             description: t('description_historicalMap')
         },
         {
