@@ -1,0 +1,14 @@
+src/app/components/Layout/Projects.jsx
+  h_b2ed03de86efde 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "67c8bfaf6788e0a10bcc3c5d41a266d8e5ffdb7e",
+  "prompts": {},
+  "humans": {
+    "h_b2ed03de86efde": {
+      "author": "Pau Melia <paumal@ext.inditex.com>"
+    }
+  }
+}
