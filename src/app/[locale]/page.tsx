@@ -5,8 +5,10 @@ import { Hero } from '@/app/components/Layout/Hero';
 import { Projects } from '@/app/components/Layout/Projects';
 import { About } from '@/app/components/Layout/About';
 import { Footer } from '@/app/components/Layout/Footer';
+import { unstable_setRequestLocale } from 'next-intl/server';
 
-export default function HomePage() {
+export default function HomePage({params: {locale}}: {params: {locale: string}}) {
+  unstable_setRequestLocale(locale);
   return (
     <>
 
