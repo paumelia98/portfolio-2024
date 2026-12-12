@@ -1,0 +1,21 @@
+package-lock.json
+  s_e8e1d7333b5d17::t_661146d0e5d856 11,13-14,89,160-163,166-168,172,182-184,188,198-200,204-207,217-219,223-226,236-238,242-245,255-257,261-264,274-276,280,290-292,296,306-308,312,1026-1029,1035-1038,1040,1055-1063
+package.json
+  s_e8e1d7333b5d17::t_3f24af231d92a9 12,14-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "86feee3a82713956cab1a7443fa09c92a501379d",
+  "prompts": {},
+  "sessions": {
+    "s_e8e1d7333b5d17": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26c65-b464-7042-bd1f-a4254893ab6a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Pau Melia <paumal@ext.inditex.com>"
+    }
+  }
+}
